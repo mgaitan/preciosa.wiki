@@ -1,0 +1,43 @@
+Generadores de apps móviles
+---------------------------
+
+* Phonegap (multiplafaroma): HTML5 + js + css
+
+    http://phonegap.com/
+
+* Cordova (multiplaforma): HTML5 + js + css 
+
+    http://cordova.apache.org/
+
+* App Inventor (sólo android): GUI y programación gráfica. 
+    
+    http://appinventor.mit.edu/
+
+Bibliotecas y herramientas útiles
+---------------------------------
+
+* Lector de codigo de barras `Zxing <https://code.google.com/p/zxing/>`_
+
+    * implementación en `Android <http://code.google.com/p/zxing/wiki/GettingStarted#android/>`_    
+
+    * implementación en `Blackberry <http://supportforums.blackberry.com/t5/Java-Development/Barcode-recognition/m-p/558812#M114179>`_
+
+    * implementación en `iphone <http://zxing.googlecode.com/svn/trunk/iphone/>`_
+
+    * `phonegap plugin <https://github.com/phonegap/phonegap-plugins>`_ implementa para
+       todas las plataformas
+
+    * SL4A (3 lineas de python!): http://www.mattcutts.com/blog/android-barcode-scanner/
+    
+
+Aplicaciones similares
+-----------------------
+
+* Gas Buddy: precio de combustibles en USA
+
+    http://gasbuddy.com/
+    https://www.gaspricedata.com/
+
+* Red Laser
+
+    https://play.google.com/store/apps/details?id=com.ebay.redlaser&hl=es
