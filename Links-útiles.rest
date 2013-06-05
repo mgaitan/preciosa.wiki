@@ -1,3 +1,6 @@
+Algunos links que se fueron mencionando y pueden ser útiles en el desarrollo
+
+
 Generadores de apps móviles
 ---------------------------
 
