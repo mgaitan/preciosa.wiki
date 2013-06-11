@@ -1,0 +1,125 @@
+Para scrapping
+
+
+Coto
+----
+
+Data:
+
+- Nombre 
+- Horarios
+- Dirección (incluye Ciudad)
+- Teléfono
+- Tipo de Local
+
+Formato: 
+
+- tabla html única
+
+http://www.coto.com.ar/mapassucursales/Sucursales/ListadoSucursales.aspx
+
+
+La Anónima
+----------
+
+Data: 
+
+- Nº sucursal (denominación?)
+- Dirección (incluye ciudad)
+- Teléfono
+- Sectores
+- Foto
+- Horarios (no siempre)
+- Gerente sucursal (no siempre)
+
+Formato:
+
+http://www.laanonima.com.ar/sucursales/sucursal.php?id=XXX
+
+con ```XXX``` desde 1 a 158
+
+Walmart
+-------
+
+Data:
+
+- Denonimación
+- Dirección 
+- Horario
+- Teléfono
+- Servicios
+- Medios de pago
+- Medios de transporte
+
+http://www.walmart.com.ar/sucursales/cabildo.php
+
+
+Jumbo
+------
+
+Data: 
+
+- Denominación
+- Dirección (incluye ciudad)
+- Teléfono
+- foto
+- Horarios (no siempre)
+- Medios de pago
+- servicios
+
+Formato:
+
+http://www.jumbo.com.ar/sucursales/info.php?id=XX
+
+con ```XX``` desde 1 a 21
+
+Vea
+----
+
+- denominación
+- Dirección (incluye Ciudad)
+- Foto
+- Teléfonos
+- Horarios
+- Playa si/no
+
+Formato json
+
+via ajax invoca via GET a url con el formato 
+http://www.supermercadosvea.com.ar/sucursales-obtener.html?provincia_id=X&localidad_id=0
+    
+Donde X es: 
+
+1: Buenos Aires
+13: Catamarca
+3: Chaco
+23: Chubut
+2: Cordoba
+6: Corrientes
+15: Entre Rios
+5: Formosa
+10: Jujuy
+8: La Pampa
+18: La Rioja
+17: Mendoza
+4: Misiones
+16: Neuquen
+22: Rio Negro
+14: Salta
+b20: San Juan
+12: San Luis
+21: Santa Cruz
+9: Santa Fe
+7: Santiago del Estero
+19: Tierra del Fuego
+11: Tucuman
+
+
+Disco
+-----
+
+La web http://www.disco.com.ar/ tiene una sección "Sucursales" pero está basada íntegramente
+en flash y parece no tener datos (a menos no funciona en linux)
+
+
+
