@@ -1,42 +1,7 @@
 Para scrapping
 
-
-Coto
-----
-
-Data:
-
-- Nombre 
-- Horarios
-- Dirección (incluye Ciudad)
-- Teléfono
-- Tipo de Local
-
-Formato: 
-
-- tabla html única
-
-http://www.coto.com.ar/mapassucursales/Sucursales/ListadoSucursales.aspx
-
-
-La Anónima
-----------
-
-Data: 
-
-- Nº sucursal (denominación?)
-- Dirección (incluye ciudad)
-- Teléfono
-- Sectores
-- Foto
-- Horarios (no siempre)
-- Gerente sucursal (no siempre)
-
-Formato:
-
-http://www.laanonima.com.ar/sucursales/sucursal.php?id=XXX
-
-con ```XXX``` desde 1 a 158
+Restan realizar
+===============
 
 Walmart
 -------
@@ -121,5 +86,45 @@ Disco
 La web http://www.disco.com.ar/ tiene una sección "Sucursales" pero está basada íntegramente
 en flash y parece no tener datos (a menos no funciona en linux)
 
+Ya realizados
+==============
+
+
+Coto
+----
+
+Data:
+
+- Nombre 
+- Horarios
+- Dirección (incluye Ciudad)
+- Teléfono
+- Tipo de Local
+
+Formato: 
+
+- tabla html única
+
+http://www.coto.com.ar/mapassucursales/Sucursales/ListadoSucursales.aspx
+
+
+La Anónima
+----------
+
+Data: 
+
+- Nº sucursal (denominación?)
+- Dirección (incluye ciudad)
+- Teléfono
+- Sectores
+- Foto
+- Horarios (no siempre)
+- Gerente sucursal (no siempre)
+
+Formato:
+
+http://www.laanonima.com.ar/sucursales/sucursal.php?id=XXX
+
+con ```XXX``` desde 1 a 158
 
 
