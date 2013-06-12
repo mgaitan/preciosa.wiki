@@ -16,6 +16,12 @@ Generadores de apps móviles
     
     http://appinventor.mit.edu/
 
+Tutoriales
+----------------
+
+- Ejemplo de aplicacion con Scanner de codigo de barras para Phonegap http://www.mobiledevelopersolutions.com/home/start/twominutetutorials/tmt3
+
+
 Bibliotecas y herramientas útiles
 ---------------------------------
 
