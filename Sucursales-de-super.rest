@@ -4,23 +4,6 @@ Restan realizar
 ===============
 
 
-Jumbo
-------
-
-Data: 
-
-- Denominación
-- Dirección (incluye ciudad)
-- Teléfono
-- foto
-- Horarios (no siempre)
-- Medios de pago
-- servicios
-
-Formato:
-
-http://www.jumbo.com.ar/sucursales/info.php?id=XX
-
 con ```XX``` desde 1 a 21
 
 Vea
@@ -75,56 +58,4 @@ Ya realizados
 ==============
 
 
-Coto
-----
-
-Data:
-
-- Nombre 
-- Horarios
-- Dirección (incluye Ciudad)
-- Teléfono
-- Tipo de Local
-
-Formato: 
-
-- tabla html única
-
-http://www.coto.com.ar/mapassucursales/Sucursales/ListadoSucursales.aspx
-
-
-La Anónima
-----------
-
-Data: 
-
-- Nº sucursal (denominación?)
-- Dirección (incluye ciudad)
-- Teléfono
-- Sectores
-- Foto
-- Horarios (no siempre)
-- Gerente sucursal (no siempre)
-
-Formato:
-
-http://www.laanonima.com.ar/sucursales/sucursal.php?id=XXX
-
-con ```XXX``` desde 1 a 158
-
-
-Walmart
--------
-
-Data:
-
-- Denonimación
-- Dirección 
-- Horario
-- Teléfono
-- Servicios
-- Medios de pago
-- Medios de transporte
-
-http://www.walmart.com.ar/sucursales/cabildo.php
-
+coto, anonima, walmart , jumbo
