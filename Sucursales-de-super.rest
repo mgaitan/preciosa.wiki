@@ -3,21 +3,6 @@ Para scrapping
 Restan realizar
 ===============
 
-Walmart
--------
-
-Data:
-
-- Denonimación
-- Dirección 
-- Horario
-- Teléfono
-- Servicios
-- Medios de pago
-- Medios de transporte
-
-http://www.walmart.com.ar/sucursales/cabildo.php
-
 
 Jumbo
 ------
@@ -127,4 +112,19 @@ http://www.laanonima.com.ar/sucursales/sucursal.php?id=XXX
 
 con ```XXX``` desde 1 a 158
 
+
+Walmart
+-------
+
+Data:
+
+- Denonimación
+- Dirección 
+- Horario
+- Teléfono
+- Servicios
+- Medios de pago
+- Medios de transporte
+
+http://www.walmart.com.ar/sucursales/cabildo.php
 
