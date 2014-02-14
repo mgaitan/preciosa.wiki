@@ -1,4 +1,6 @@
-**En este espacio apunteremos ideas y recursos útiles para el desarrollo de Preciosa. **
+**En este espacio apunteremos ideas y recursos útiles para el desarrollo de Preciosa.**
+
+***
 
 ### POSIBLES PROBLEMAS a EVALUAR:
 _**- Bloqueo de Señales GSM en Supermercados:**_
