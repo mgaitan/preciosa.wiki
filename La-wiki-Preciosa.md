@@ -2,7 +2,7 @@
 
 ## POSIBLES PROBLEMAS a EVALUAR:
 ### Bloqueo de Señales GSM en Supermercados: 
-Se ha detectado que en algunos supermercados (ej Coto Abasto ) han implementado bloque de señal de celular.
+* **Descripción:** Se ha detectado que en algunos supermercados (ej Coto Abasto ) han implementado bloque de señal de celular.
 * **Posibles acciones/soluciones propuestas:** contemplar un modo de funcionamiento off-line de la app para celular donde el cliente pueda realizar la consulta previamente, luego consultarla en el supermercado, poder actualizar los precios y finalmente cuando el usuario tengo señal de internet poder realizar la sincronización con el servidor de preciosa.
 * **Tareas a realizar/información a buscar:** 
 
@@ -11,13 +11,25 @@ Se ha detectado que en algunos supermercados (ej Coto Abasto ) han implementado 
 * **Tareas a realizar/información a buscar:** a) Habría que comunicarse con defensa del consumidor para ver como se suele operar en estos casos y que posibilidades hay de automatizar el sistema para que los usuarios no tengan que ir hasta una oficina de defensa del consumidoque para efectuar la denuncia personalmente. Lo ideal sería que se pueda consensuar un sistema automático donde el usario al clickear un boton de la app les envié los datos de la sucursal, el día y hora donde le fue denegada la posibilidad de evaluar los precios con el celular y que ellos actuen de oficio posteriormente. //// b) Contactarse con un abogado (preferentemente con experiencia en el rubro tecnológico/internet) para que nos asesore al respecto. 
 
 ## RECOPILACIÓN de IDEAS/PROPUESTAS/SUGERENCIAS FACTIBLES DE SER IMPLEMENTADAS A FUTURO: 
-_(formuladas en preciosa-devs@googlegroups.com y otros espacios de intercambio)_
+
+ _(formuladas en preciosa-devs@googlegroups.com y otros espacios de intercambio)_
 
 ### Geolocalización de Sucursales utilizando códigos QR.
-De forma complementaria a la Geolocalización se pueden utilizar los códigos QR
+* **Descripción:** De forma complementaria a la Geolocalización se pueden utilizar los códigos QR
 * **Ventajas/Desventajas:** Un usuario podría identificar unívocamente una determinada sucursal leyendo el código QR de la misma, de esta forma podría realizar las consultas y cargar las actualizaciones correspondientes. 
 * **Tareas a realizar/información a buscar:** _**a)**_ Verificar la situación actual, revisando la real implementaciónd de estos códigos en las distintas cadenas de supermercados /// _**b)**_ En las sucursales efectivamente implementados actualmente verificar si el código QR es específico de ese local, si representa a la persona fiscal, a un grupo de locales de una cierta zona por ejemplo. _**c)**_ Estudiar la normativa vigente en el tema para evaluar posibles acciones a tomar [http://www.afip.gov.ar/f960nm/](http://www.afip.gov.ar/f960nm/) 
 
+### Changuito Virtual para detectar los supermercados más baratos donde realizar las compras.
+* **Descripción:** Sería muy interesante que no solo se pueda chequear donde es más barato comprar tal o cual producto sino también implementar un changuito virtual para que la gente ponga todo lo que quiere comprar. Como el tiempo de la gente es limitado y además movilizarse tiene un costo sería muy anti práctico que alguien tenga que ir a 10 lugares distintos a comprar cada uno de los productos más baratos. Como alternativa lo que el sitio podría ofrecer es que según el changuito virtual del usuario, la zona de preferencias de compra, el radio en el que está dispuesto a moverse y la cantidad máxima de supermercados que esta dispuesto a recorrer, calcule dentro de esas opciones en que super/s le conviene comprar los producto. 
+
+Por ejemplo si una persona quiere comprar harina, dulce de leche, fideos, yerba y leche el sitio debería detecar todos los super disponibles en la zona y en el radio marcado por el usuario, y suponiendo que eligio un máximo de 2 super en los que está dispuesto a comprar (porque esta limitada de tiempo), la app le diría que le conviene comprar en el super A: la harina y la leche; y el super B: el dulce de leche, la yerba y los fideos. Seguramente existirá el caso donde un super C (dentro de la zona) tenga alguno de los productos más barato, pero la sumatoria de todo lo que el cliente quiere comprar en ese super termina siendo más caro, en este caso luego del que el usuario reciba la distribución más efectiva de compra en los super A y B se le puede advertir con algún cartelito que tal producto se lo puede comprar más barato en el super C o cuantos super tendría que recorrer para hacer la compra más barata posible. 
+
+Creo que sería muy bueno para cuidar aún más el bolsillo de la gente y para combatir de alguna forma el sistema de ofertas de los super grandes. Se supone que el motivo de las ofertas está basada en estudios de marketing que afirman que la gente va a los supermercados atraidos por las ofertas pero luego termina comprando más cosas (todas más caras que en otros lugares) y es ahí donde los supermercados hacen la diferencia ya que compensan con creces la rebaja realizada en el producto de oferta.
+
+* **Ventajas/Desventajas:** Le permitirá a los usuarios realizar un ahorro extra detectando la combinación de sucursales más baratas donde realizar sus compras.
+
+
 ### Título.
 * **Posibles acciones/soluciones propuestas:**
+* **Ventajas/Desventajas:**
 * **Tareas a realizar/información a buscar:** 
