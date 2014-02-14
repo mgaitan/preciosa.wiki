@@ -5,7 +5,6 @@ _**+ Bloqueo de Señales GSM en Supermercados:**_
 * **Descripción:** Se ha detectado que en algunos supermercados (ej Coto Abasto ) han implementado bloque de señal de celular.
 * **Posibles acciones/soluciones propuestas:** contemplar un modo de funcionamiento off-line de la app para celular donde el cliente pueda realizar la consulta previamente, luego consultarla en el supermercado, poder actualizar los precios y finalmente cuando el usuario tengo señal de internet poder realizar la sincronización con el servidor de preciosa.
 * **Tareas a realizar/información a buscar:** 
-
 .
 
 _**+ Persecusión de Personal de Seguridad Privado a clientes que tratan de tomar fotos o scanear EAN/UPC de los productos.**_
@@ -26,9 +25,7 @@ _**+ Persecusión de Personal de Seguridad Privado a clientes que tratan de toma
 
 _**+ Changuito Virtual para detectar los supermercados más baratos donde realizar las compras.**_
 * **Descripción:** Sería muy interesante que no solo se pueda chequear donde es más barato comprar tal o cual producto sino también implementar un changuito virtual para que la gente ponga todo lo que quiere comprar. Como el tiempo de la gente es limitado y además movilizarse tiene un costo sería muy anti práctico que alguien tenga que ir a 10 lugares distintos a comprar cada uno de los productos más baratos. Como alternativa lo que el sitio podría ofrecer es que según el changuito virtual del usuario, la zona de preferencias de compra, el radio en el que está dispuesto a moverse y la cantidad máxima de supermercados que esta dispuesto a recorrer, calcule dentro de esas opciones en que super/s le conviene comprar los producto. 
-
 Por ejemplo si una persona quiere comprar harina, dulce de leche, fideos, yerba y leche el sitio debería detecar todos los super disponibles en la zona y en el radio marcado por el usuario, y suponiendo que eligio un máximo de 2 super en los que está dispuesto a comprar (porque esta limitada de tiempo), la app le diría que le conviene comprar en el super A: la harina y la leche; y el super B: el dulce de leche, la yerba y los fideos. Seguramente existirá el caso donde un super C (dentro de la zona) tenga alguno de los productos más barato, pero la sumatoria de todo lo que el cliente quiere comprar en ese super termina siendo más caro, en este caso luego del que el usuario reciba la distribución más efectiva de compra en los super A y B se le puede advertir con algún cartelito que tal producto se lo puede comprar más barato en el super C o cuantos super tendría que recorrer para hacer la compra más barata posible. 
-
 Se supone que el motivo de las ofertas está basada en estudios de marketing que afirman que la gente va a los supermercados atraidos por las ofertas pero luego termina comprando más cosas (todas más caras que en otros lugares) y es ahí donde los supermercados hacen la diferencia ya que compensan con creces la rebaja realizada en el producto de oferta.
 
 * **Ventajas/Desventajas:** Le permitirá a los usuarios realizar un ahorro extra detectando la combinación de sucursales más baratas donde realizar sus compras.
