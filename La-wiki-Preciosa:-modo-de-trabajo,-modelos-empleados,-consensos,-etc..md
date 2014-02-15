@@ -177,10 +177,8 @@ Preciosa es un proyecto comunitario basado en software libre que será distribui
 ***
 
 ### Glosario
-UPC 
- 
-PLU  
+* **EAN/UPC/PLU:** distintos tipos de códigos de barras. [Véase Referencia](http://es.wikipedia.org/wiki/C%C3%B3digo_de_barras)  
 
-Scrapping:
+* **Scrapping:** Web Scraping es una técnica utilizada mediante programas de software para extraer información de sitios web. Usualmente, estos programas simulan la navegación de un humano en la World Wide Web ya sea utilizando el protocolo HTTP manualmente, o incrustando un navegador en una aplicación como puede ser Internet Explorer o Mozilla Firefox. [Véase Referencia](http://es.wikipedia.org/wiki/Web_scraping)
 
-JSON:
+* **JSON:** acrónimo de JavaScript Object Notation, es un formato ligero para el intercambio de datos. JSON es un subconjunto de la notación literal de objetos de JavaScript que no requiere el uso de XML. [Véase Referencia.](http://es.wikipedia.org/wiki/JSON).
