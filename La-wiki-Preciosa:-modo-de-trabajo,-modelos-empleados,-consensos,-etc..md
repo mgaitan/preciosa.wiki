@@ -62,7 +62,7 @@ Para intentar aprovechar la "buena voluntad" de gente que se ha interesado por l
 * Formulario para "mapear" descripciones genéricas de los productos a una marca (ejemplo para un humano argentino es fácil decodificar que por la descripcion de [2] es un producto marca Natura, pero para un algoritmo no es tan trivial (mucho más facil hacer un form). 
 * Geoposicionar las sucursales: la mayoria de los datos que tenemos tiene la direccion (como texto) y la ciudad (como ID, texto, coordenadas, etc), pero realmente desconocemos el "lugar exácto donde está el super" y si google maps no sabe decodificar la direccion, se va a complicar la implementación de ideas futuras. 
 
-
+***
 
 ### Modelos de Datos Utilizado:
 * _**Código del Modelo**_ (con algunos agregados): https://github.com/mgaitan/preciosa/blob/feature/modelado-base/preciosa/precios/models.py 
@@ -70,6 +70,7 @@ La categoría es una árbol (subcategoria) y los precios bajo acuerdo se moldear
 
 * _**Gráfico del Modelo:**_ [http://yuml.me/edit/44e615f4](http://yuml.me/edit/44e615f4)
 
+***
 
 ### Mecanismo de Recopilación de Información sobre productos/sucursales:
 Se está realizando un proceso de scrapping para extraer la información de productos y sucursales de sitios web de las distintas cadenas de supermercados.
@@ -118,6 +119,7 @@ _**¿En que hace falta ayuda entonces?**_
 
 Gente que quiera encarar tickets de scrapping de datos puede consultar la [lista correspondiente.](https://github.com/mgaitan/preciosa/issues?page=1&state=open)
 
+***
 
 ### Identificación, carga y descarga de datos de los usuarios.
 Si bien aún no se ha tomado una definición concreta en relación a estos aspectos, se ha comenzado la discusión de la temática a través del grupo de desarrollo de googlegroups, en el cual han surgido varias propuestas:
@@ -142,6 +144,7 @@ Una alternativa podría ser "premiar" o incentivar de alguna forma a los que car
 Los usuarios registrados estaría habilitados para subir un precio nuevo, y los otros usuarios podrían votarlo/verificarlo. El peso de los votos depende de si los que votan son usuarios registrados o usuarios anónimos, etc. Por ejemplo para verificar un precio podría hacer falta 1 voto de otro usuario registrado o 3 de usuarios anónimos.
 Otra forma de incentivar a participar es la típica gilada de las medallitas y los premios. Si la app tiene una web propia, se puede publicar un ranking de los mejores colaboradores, etc.
 
+***
 
 ### Ubicación del Cliente.
 La idea de base es que cuando un usuario ingresa al sitio web debería consultarsele sobre su ubicación actual. 
@@ -152,7 +155,7 @@ A futuro la idea es que a traves de geolocalización automáticamente se pueda d
 
 En la web será analogo a esto último. Se podría detectar, con geoip por ejemplo, desde donde está el usuario consultando y de esta forma se podrían filtrar los resultados para esa ciudad.
 
-
+***
 
 ### Herramientas y Plataforma de Desarrollo de Preciosa
 _**Aplicación WEB y API Rest: **_
@@ -165,10 +168,13 @@ Las aplicación móbil de Preciosa será desarrolladas inicialmente con PhoneGap
 
 _¿Más info de PhoneGap?_ [http://es.wikipedia.org/wiki/PhoneGap](http://es.wikipedia.org/wiki/PhoneGap)
 
+***
 
 ### Licencia
 Preciosa es un proyecto comunitario basado en software libre que será distribuido bajo licencia AGPL.
 ¿Qué es AGPL?: [http://es.wikipedia.org/wiki/GNU_Affero_General_Public_License](http://es.wikipedia.org/wiki/GNU_Affero_General_Public_License)
+
+***
 
 ### Glosario
 UPC 
