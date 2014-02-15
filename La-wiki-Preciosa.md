@@ -3,17 +3,17 @@
 ***
 
 ### OBJETIVOS A CORTO PLAZO FIJADOS PARA PRECIOSA
-Teniendo en cuenta la gran repercusión mediática que ha tenido la aplicación en distintos medios de comunicación nacionales y provinciales, se hace urgente apurar el desarrollo para estar contando con una primera versión funcional para fines de febrero, principios de marzo.
+Teniendo en cuenta la gran repercusión mediática que ha tenido la aplicación en distintos medios nacionales y provinciales, se hace urgente apurar el desarrollo con el objetivo de contar con una primera versión funcional de todo el sistema para fines de febrero, principios de marzo.
 
 _Las preguntas a realizarse para fijar estos objetivos pasan por:_
 - A DONDE HAY QUE LLEGAR 
 - CUANDO
 - y COMO (que tareas concretas hay que hacer)
 
-Teniendo en cuenta las limitaciones temporales y la disponibilidad de colaboradores se propone tratar de alcanzar un _**"MVP"**_ [[ver wikipedia]]([http://es.wikipedia.org/wiki/Producto_viable_m%C3%ADnimo]) de Preciosa: las funciones minimas que prueben que "la idea funciona/puede funcionar". 
+Teniendo en cuenta las limitaciones temporales y la disponibilidad de colaboradores se propone tratar de alcanzar un ["MVP"](http://es.wikipedia.org/wiki/Producto_viable_m%C3%ADnimo) de Preciosa: las funciones minimas que prueben que "la idea funciona/puede funcionar". 
 Esto está bosquejado en la maqueta de la app mobile, que podés ver en el siguiente [link.](http://mgaitan.github.io/preciosa_mobile/)
 
-**Resumiendo:** "El usuario indica en qué super está,  busca productos por codigo, categorias o palabras y recibe como información el último (o más confiable) precio en esa sucursal (si existe) y el mejor de la ciudad.
+**Resumiendo la idea:** "El usuario indica en qué super está,  busca productos por codigo, categorias o palabras y recibe como información el último (o más confiable) precio en esa sucursal (si existe) y el mejor de la ciudad.
 A su vez se le pide al usuario que confirme o corrija con el precio que está viendo en la góndola" 
 
 A ese flow básico de uso se le pueden sumar muchisimas cosas: 
@@ -22,7 +22,7 @@ b) que te de más info sobre el producto.
 c) que te deje dar de alta desde el propio teléfono una sucursal/producto, incluso ciudad, que no está en nuestra base de datos.
 y muchisimas otras cosas que se nos ocurrieron y se nos van a ir ocurriendo. 
 
-**_Para poder alcanzar el objetivo básico planteado hay muchos inconvenientes a solucionar y tareas a realizar: _**
+_**Para poder alcanzar el objetivo básico planteado hay muchos inconvenientes a solucionar y tareas a realizar:**_
 
 **+ API REST:**
 - Toda la API rest (el ticket #2, pilar de todo el sistema), el cual deberá poder:
@@ -41,7 +41,9 @@ y muchisimas otras cosas que se nos ocurrieron y se nos van a ir ocurriendo.
 - En la aplicacion web, la cosa deberia ser minimamente igual, sólo que a priori no pondria form para "enviar precios" desde la web. (aunque quizas haya gente que se toma el trabajo de desgrabar un ticket más comodo en su casa). 
 
 
-_**Datos Iniciales**_ 
+
+_**Datos Iniciales de Preciosa**_
+ 
 Por el momento lo unico que hay son aproximadamente 9000 productos con código de barra conocidos con los precios de las plataformas e-commerce de Walmart, Coto y Jumbo (no todos los productos tiene los tres precios)  y tambien, claro, los productos dentro del acuerdo de precios del gobierno. 
 Algo importante a resolver es que por el momento no tenemos ningun precio, de ningun producto, de ninguna sucursal.  
 
@@ -51,8 +53,7 @@ La segunda vez que consulten desde Córdoba, ya podremos dar dos referencias y a
 
 _**Implementación de Herramientas para Aprovechar la Ayuda de Colaboradores sin Conocimientos Técnicos**_
 
-Para intentar aprovechar la "buena voluntad" de gente que le interesó la idea pero no tiene conocimientos técnicos y para esto necesito/necesitamos implementar un conjunto basico de formularios en la web (o sea, django simple y puro) 
-Es decir, infraestructura básica para que *humanos* aumenten o corrijan nuestro datos. 
+Para intentar aprovechar la "buena voluntad" de gente que se ha interesado por la idea pero no tiene conocimientos técnicos se necesita implementar un conjunto básico de formularios en la web (o sea, django simple y puro). Es decir, infraestructura básica para que *humanos* aumenten o corrijan nuestro datos. 
 
 **En principio lo importante sería:** 
 * signup/login (#58)
@@ -115,7 +116,7 @@ Los datos importantes son "nombre, ciudad, direccion" (si fuese posible, provinc
 
 _**¿En que hace falta ayuda entonces?**_
 
-Gente que quiera encarar tickets de scrapping de datos puede consultar la [lista](https://github.com/mgaitan/preciosa/issues?page=1&state=open)
+Gente que quiera encarar tickets de scrapping de datos puede consultar la [lista correspondiente.](https://github.com/mgaitan/preciosa/issues?page=1&state=open)
 
 
 ### Identificación, carga y descarga de datos de los usuarios.
@@ -159,7 +160,7 @@ El desarrollo será llevado adelante utilizando el framework de desarrollo de si
 
 _¿Más info de Django?_ [http://es.wikipedia.org/wiki/Django_(framework)](http://es.wikipedia.org/wiki/Django_(framework)).
 
-_**APP Celular:**_ 
+_**APP Celular:**_
 Las aplicación móbil de Preciosa será desarrolladas inicialmente con PhoneGap, un entorno de desarrollo multiplataforma que permite realizar un único desarrollo basado en lenguajes comunes como CCS3, Java Script y HTML5, siendo fácilmente exportable a todas las plataformas más populares de celualares de la actualidad (Android, Windows Mobile, Blackberry ,Symbian, IOS).
 
 _¿Más info de PhoneGap?_ [http://es.wikipedia.org/wiki/PhoneGap](http://es.wikipedia.org/wiki/PhoneGap)
@@ -167,7 +168,7 @@ _¿Más info de PhoneGap?_ [http://es.wikipedia.org/wiki/PhoneGap](http://es.wik
 
 ### Licencia
 Preciosa es un proyecto comunitario basado en software libre que será distribuido bajo licencia AGPL.
-Más info sobre AGPL: (http:/ )
+¿Qué es AGPL?: [http://es.wikipedia.org/wiki/GNU_Affero_General_Public_License](http://es.wikipedia.org/wiki/GNU_Affero_General_Public_License)
 
 ### Glosario
 UPC 
