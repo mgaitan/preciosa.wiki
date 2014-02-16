@@ -19,7 +19,7 @@ Cuantos usuarios super activos tiene que haber para hacer eso?
 
 tenemos 30mil productos a escanear, en un mes, hace un promedio de 1000 por dia, pero siempre habrá "dispersión" (si no los 1000 escaneos por dia justo tendrian que ser seleccionadamente de productos distintos a los del dia anterior). Asi que pongamos que son 2000 escaneos por dia (?)
 
-Ponele que un usuario vaya al super 2 veces por mes. Entonces se necesitan 100 usuarios por sucursal que activamente escaneen 10 productos cada vez que van. Es decir, 100*250 = 2500 usuarios
+Ponele que un usuario vaya al super 2 veces por mes. Entonces se necesitan 100 usuarios por sucursal que activamente escaneen 10 productos cada vez que van. Es decir, 100*250 = 25000 usuarios
 
 
 
