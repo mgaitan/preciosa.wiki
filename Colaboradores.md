@@ -34,4 +34,7 @@ git log --format='%aN' | awk '{arr[$0]++} END{for (i in arr){print arr[i], i;}}'
 
 - Jorge Saffe
 
+## Mascotas
+
+- [Zamba y Minou](http://a.disquscdn.com/uploads/mediaembed/images/844/2727/original.jpg)
 
