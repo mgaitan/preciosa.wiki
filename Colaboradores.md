@@ -41,5 +41,5 @@ git log --format='%aN' | awk '{arr[$0]++} END{for (i in arr){print arr[i], i;}}'
 
 ## Mascotas
 
-- [Zamba y Minou](http://a.disquscdn.com/uploads/mediaembed/images/844/2727/original.jpg)
+- [Zamba y Minou](https://twitter.com/tin_nqn_/status/400337125247172608)
 
