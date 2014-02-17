@@ -33,6 +33,13 @@ _**+ Notificaciones automáticas que informen sobre productos a muy buen precio 
 
 .
 
+_**+ Precio, Cantidad, Calidad, Características, Promociones**_
+* **Descripción:** No solo varia el precio de un producto entre marca y marca, sino que ademas suelen variar las cantidades, y dependiendo del tipo de producto esto se expresa en peso (bruto y neto) o en unidades (ej: cantidad de fósforos) o en dimensiones (Ej: metros de papel higiénico), este es un elemento importante a la hora de determinar que producto es mas barato. Adicionalmente este elemento se combina con las promociones de cada cadena, de cada sucursal y de las tarjetas a las que esta subscrito el usuario (puede que un producto X sea en principio mas barato que el producto Y pero que determinados días haya una promoción en determinada cadena que ponga mas barato el producto Y, o que el usuario tenga tarjeta de determinado banco al que determinada cadena le aplique un descuento si compra los productos de la marcha del producto Y, o que el usuario este subscrito a la tarjeta de descuentos de determinada tarjeta, o alguna de la de los diarios que afectan el valor final del producto de determinada marca, etc.). Adicionalmente puede que el usuario tenga interés en comprar barato pero dentro de determinados limites de calidad.
+* **Posibles acciones/soluciones propuestas:** tener en cuenta en el calculo la relación precio/peso(o cantidad o dimensión), permitir al usuario decidir si quiere el producto de cualquier marca o de una marca determinada o de un conjunto determinado de marcas que el seleccione, incluir un perfil de usuario configurable donde este puede colocar si tiene determinada tarjeta, o esta subscrito a determinado club, con el fin de ajustar el calculo a ello, tener en cuenta las promociones de cada cadena con el fin de (de acuerdo a la fecha) ajustar el calculo a las mismas, permitir que el usuario indique cuantas unidades de cada producto quiere (con el fin de tener en cuenta en el calculo las promociones por cantidad) 
+* **Ventajas/Desventajas:** habría que tener en cuenta esto para brindar un resultado mas cercano a la realidad, idealmente habría que tener en cuenta las tazas de interés de las tarjetas de crédito para no reproducir la falsa propaganda de descuento que termina no siendo tal 
+* **Tareas a realizar/información a buscar:**  buscar promociones de cadenas, las puntuales de las sucursales, descuentos de tarjetas, de clubes, etc.
+.
+
 _**+ "Título"**_
 * **Descripción:**
 * **Posibles acciones/soluciones propuestas:**
