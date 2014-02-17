@@ -19,11 +19,16 @@ git log --format='%aN' | awk '{arr[$0]++} END{for (i in arr){print arr[i], i;}}'
 - Bárbara Couto
 - Marysol Farneda
 
+## Sysadmining
+
+- Mariano Verdú
+- Fernando Duz
+
 ## Diseño
 
-- Guille Madoz (logo original)
 - Mar Spada
 - Juan Mora
+- Guille Madoz (logo original)
 
 ## Documentación
 
