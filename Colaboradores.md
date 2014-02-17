@@ -1,6 +1,6 @@
 Esta página lleva la lista de gente que de alguna u otra manera contribuye o contribuyó al desarrollo de Preciosa.  
 
-## Programadores (Autores de commits en el código)
+## Programadores (autores de commits)
 
 - Martín Gaitán
 - cttn
