@@ -27,8 +27,13 @@ git log --format='%aN' | awk '{arr[$0]++} END{for (i in arr){print arr[i], i;}}'
 ## Diseño
 
 - Mar Spada
+- Mauricio Micheloud
 - Juan Mora
 - Guille Madoz (logo original)
+
+## Adquisición de datos 
+
+- Juan Pablo Duzdevich
 
 ## Documentación
 
