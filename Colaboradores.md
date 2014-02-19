@@ -28,6 +28,7 @@ git log --format='%aN' | awk '{arr[$0]++} END{for (i in arr){print arr[i], i;}}'
 
 - Mar Spada
 - Mauricio Micheloud
+- Tania W
 - Juan Mora
 - Guille Madoz (logo original)
 
