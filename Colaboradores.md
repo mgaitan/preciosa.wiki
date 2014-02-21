@@ -43,6 +43,13 @@ git log --format='- %aN' | awk '{arr[$0]++} END{for (i in arr){print arr[i], i;}
 
 - Jorge Saffe
 
+## Revisión y feedback técnico
+
+- Facundo Batista
+- Mariano Guerra
+- Juan Cabral
+
+
 ## Mascotas
 
 - [Zamba y Minou](https://twitter.com/tin_nqn_/status/400337125247172608)
