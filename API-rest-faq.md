@@ -53,12 +53,24 @@ Se devolverá:
 
 - Si no hay datos para el radio/ciudad, enviar precio online de la misma cadena
 
-
 #### Se podrán CREAR objetos que no sean "precio" ? 
 
 Sí, sucursales y productos. Esta información tendrá que quedar "marcada" como "no confirmada". Sobre todo en el caso de un precio asociado a una sucursal enviada por un usuario que entra dentro de "los mejores para un radio", debe advertirse al usuario que no estamos seguros de esa validez. 
 
+Una posibilidad para descartar sucursales "inexistentes" es evaluar a traves de su frecuencia de uso. 
+Si aun siendo "dectactada" como la más cercana a un punto, el usuario la cambia puede considerarse como un "voto en contra". O directamente puede preguntarsele al usuario *¿Conocés este super?*"
+
+### Otras cosas charladas
+
+- La optimización 
+
+- Facundo Batista recomendó el libro [RESTful Best Practices](https://raw.github.com/tfredrich/RestApiTutorial.com/master/media/RESTful%20Best%20Practices-v1_1.pdf] como "material teorico" para diseñar la arquitectura. 
+- Para hacer requests ajax desde la app mobile hay que configurar el [cross domain](http://docs.phonegap.com/en/1.9.0/guide_whitelist_index.md.html)
+- A priori, que Jquery UI está bien para la interfaz, pero eso debe definirlo más quien vaya a meter más manos en la masa. Idealmente debería complementarse con Backbone para tener que manipular menos explicitamente la utilización de los datos recibidos. Ver [este doc](http://demos.jquerymobile.com/1.4.1/backbone-requirejs/)
+- El espíritu fue "todo dato nos sirve". Si hay vandalización tendrá que ver con el éxito de la app, y "entonces tu problema es otro". Los criterios de optimización a aplicar tienen que ser en función de facilitarle la vida al usuario. 
+
+¿me olvide de algo?
 
 
-- debe/puede un usuario registrarse (crear su cuenta) directamente desde el telefono?
-Sí, pero es más labor. En principio haría que la consulta sea sin usuario y para cargar, que te registres vía web (es feo, pero realizable)
+https://raw.github.com/tfredrich/RestApiTutorial.com/master/media/RESTful%20Best%20Practices-v1_1.pdf
+
