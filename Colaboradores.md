@@ -4,13 +4,16 @@ Esta página lleva la lista de gente que de alguna u otra manera contribuye o co
 
 - Martín Gaitán
 - cttn
-- Gustavo Picón (tabo)
+- Ignacio Benedetti
 - Joao Mesquita
+- Gustavo Picon
+- Walter Alini
+- Pablo Ambrosio
 
 Nota: actualizar con 
 
 ```bash
-git log --format='%aN' | awk '{arr[$0]++} END{for (i in arr){print arr[i], i;}}' | sort -rn | cut -d\  -f2-
+git log --format='- %aN' | awk '{arr[$0]++} END{for (i in arr){print arr[i], i;}}' | sort -rn | cut -d\  -f2-
 ```
 
 ## Comunicación
