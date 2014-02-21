@@ -1,7 +1,7 @@
 Este apunte es resultado de la charla via Hangout el jueves 20 de febrero
 
 
-Los temas que charlamos tienen que ver con el diseño de la API. 
+Los temas que charlamos tienen que ver con la arquitectura de la API relacionados con los casos de uso de la aplicación movil
 
 
 #### Es obligatorio que el usuario se geolocalice y esté en una sucursal de  super? o le dejamos consultar precios desde su casa? y para enviar  precios, puede desde cualquier lado?
@@ -40,9 +40,9 @@ Una excepción a esto pueden ser los thumbnails de los productos, que a priori s
 
 #### qué muestra la pantalla de detalle de un producto
 
-Además de la descripción y otros detalles del producto
+Además de la descripción, url a la foto y otros detalles del producto 
 
-devolverá 
+Se devolverá:
 
 - los últimos precios *distintos* registrados para la sucursal ordenados de más nuevo a más viejo. En la interfaz el precio más reciente aparecerá más detacado. 
   
@@ -56,7 +56,7 @@ devolverá
 
 #### Se podrán CREAR objetos que no sean "precio" ? 
 
-Sí, sucursales y productos. Esta información tendrá que quedar "marcada" como "no confirmada". Sobre todo en el caso de un precio asociado a una sucursal enviada por un usuario que entra dentro de "los mejores para un radio", debe advertirse al usurio que no estamos seguros de esa validez. 
+Sí, sucursales y productos. Esta información tendrá que quedar "marcada" como "no confirmada". Sobre todo en el caso de un precio asociado a una sucursal enviada por un usuario que entra dentro de "los mejores para un radio", debe advertirse al usuario que no estamos seguros de esa validez. 
 
 
 
