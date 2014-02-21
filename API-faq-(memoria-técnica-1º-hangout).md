@@ -64,13 +64,10 @@ Si aun siendo "dectactada" como la más cercana a un punto, el usuario la cambia
 
 - La optimización 
 
-- Facundo Batista recomendó el libro [RESTful Best Practices](https://raw.github.com/tfredrich/RestApiTutorial.com/master/media/RESTful%20Best%20Practices-v1_1.pdf] como "material teorico" para diseñar la arquitectura. 
+- Facundo Batista recomendó el libro [RESTful Best Practices](https://raw.github.com/tfredrich/RestApiTutorial.com/master/media/RESTful%20Best%20Practices-v1_1.pdf) como "material teorico" para diseñar la arquitectura. 
 - Para hacer requests ajax desde la app mobile hay que configurar el [cross domain](http://docs.phonegap.com/en/1.9.0/guide_whitelist_index.md.html)
 - A priori, que Jquery UI está bien para la interfaz, pero eso debe definirlo más quien vaya a meter más manos en la masa. Idealmente debería complementarse con Backbone para tener que manipular menos explicitamente la utilización de los datos recibidos. Ver [este doc](http://demos.jquerymobile.com/1.4.1/backbone-requirejs/)
 - El espíritu fue "todo dato nos sirve". Si hay vandalización tendrá que ver con el éxito de la app, y "entonces tu problema es otro". Los criterios de optimización a aplicar tienen que ser en función de facilitarle la vida al usuario. 
 
 ¿me olvide de algo?
-
-
-https://raw.github.com/tfredrich/RestApiTutorial.com/master/media/RESTful%20Best%20Practices-v1_1.pdf
 
