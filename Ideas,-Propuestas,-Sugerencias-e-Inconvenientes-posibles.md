@@ -6,41 +6,40 @@
 ### RECOPILACIÓN de IDEAS/PROPUESTAS/SUGERENCIAS: 
  _(formuladas en preciosa-devs@googlegroups.com y otros espacios de intercambio)_
 
-_**- Geolocalización de Sucursales utilizando códigos QR.**_
+##### Geolocalización de Sucursales utilizando códigos QR.
+
 * **Descripción:** De forma complementaria a la Geolocalización se pueden utilizar los códigos QR para identificar locales.
 * **Ventajas/Desventajas:** Un usuario podría identificar unívocamente una determinada sucursal leyendo el código QR de la misma, de esta forma podría tener rápidamente cuales son los productos más baratos, o que le conviene comprar en el lugar de una lista de favoritos que haya creado en su cuenta, realizar las consultas de precios y cargar las actualizaciones correspondientes. 
 * **Tareas a realizar/información a buscar:** _**a)**_ Verificar la situación actual, revisando la real implementaciónd de estos códigos en las distintas cadenas de supermercados /// _**b)**_ En las sucursales efectivamente implementados actualmente verificar si el código QR es específico de ese local, si representa a la persona fiscal, a un grupo de locales de una cierta zona por ejemplo. _**c)**_ Estudiar la normativa vigente en el tema para evaluar posibles acciones a tomar [http://www.afip.gov.ar/f960nm/](http://www.afip.gov.ar/f960nm/) 
 
-.
 
-_**- Changuito Virtual para detectar los supermercados más baratos donde realizar las compras.**_
+##### Changuito Virtual para detectar los supermercados más baratos donde realizar las compras.
+
 * **Descripción:** Sería muy interesante que no solo se pueda chequear donde es más barato comprar tal o cual producto sino también implementar un changuito virtual para que la gente ponga todo lo que quiere comprar. Como el tiempo de la gente es limitado y además movilizarse tiene un costo sería muy anti práctico que alguien tenga que ir a 10 lugares distintos a comprar cada uno de los productos más baratos. Como alternativa lo que el sitio podría ofrecer es que según el changuito virtual del usuario, la zona de preferencias de compra, el radio en el que está dispuesto a moverse y la cantidad máxima de supermercados que esta dispuesto a recorrer, calcule dentro de esas opciones en que super/s le conviene comprar los producto. 
 Por ejemplo si una persona quiere comprar harina, dulce de leche, fideos, yerba y leche el sitio debería detecar todos los super disponibles en la zona y en el radio marcado por el usuario, y suponiendo que eligio un máximo de 2 super en los que está dispuesto a comprar (porque esta limitada de tiempo), la app le diría que le conviene comprar en el super A: la harina y la leche; y el super B: el dulce de leche, la yerba y los fideos. Seguramente existirá el caso donde un super C (dentro de la zona) tenga alguno de los productos más barato, pero la sumatoria de todo lo que el cliente quiere comprar en ese super termina siendo más caro, en este caso luego del que el usuario reciba la distribución más efectiva de compra en los super A y B se le puede advertir con algún cartelito que tal producto se lo puede comprar más barato en el super C o cuantos super tendría que recorrer para hacer la compra más barata posible. 
 Se supone que el motivo de las ofertas está basada en estudios de marketing que afirman que la gente va a los supermercados atraidos por las ofertas pero luego termina comprando más cosas (todas más caras que en otros lugares) y es ahí donde los supermercados hacen la diferencia ya que compensan con creces la rebaja realizada en el producto de oferta.
 
 * **Ventajas/Desventajas:** Le permitirá a los usuarios realizar un ahorro extra detectando la combinación de sucursales más baratas donde realizar sus compras.
 
-.
-
 _**- Ampliar la Base Comercios en la Base de Datos más allá de la cadena de Supermercados.**_
 * **Descripción:** La idea consiste en que la aplicación no se limite solo a las cadenas de hiper/supermercados, sino que puedan sumarse en el futuro grandes corralones de materiales para la construcción, distribuidores locales/zonales de mercadería, pequeños almacenes, la despensas de los barrios, etc.
 * **Ventajas/Desventajas:** De poder concretarse esta expansión en la base de datos se le podrían brindar a los usuarios muchas más opciones de compra, distinta a los supermercados de medianas y grandes cadenas de supermercados (que casualmente son siempre las lideres en las denuncias de defensa del consumidor por abusos contra los clientes en el rubro). Además, de esta forma, se podría incentivar a los vecinos a que compren en las despensas de sus barrios colaborando en el sostenimiento y creación de pequeñas y medianas empresas (lease quioscos, despensas y almacenes de barrio).   
 
-.
 
-_**+ Notificaciones automáticas que informen sobre productos a muy buen precio en la sucursal que se encuente el usuario **_
+##### Notificaciones automáticas que informen sobre productos a muy buen precio en la sucursal que se encuente el usuario 
+
 * **Descripción:** Te fuiste a comprar a un supermercado y te llega una notificacion diciendo "Aprovechá que estás aquí y comprá xxx producto, porque esta mas barato que en otros lados"
 
-.
+##### Precio, Cantidad, Calidad, Características, Promociones
 
-_**+ Precio, Cantidad, Calidad, Características, Promociones**_
 * **Descripción:** No solo varia el precio de un producto entre marca y marca, sino que ademas suelen variar las cantidades, y dependiendo del tipo de producto esto se expresa en peso (bruto y neto) o en unidades (ej: cantidad de fósforos) o en dimensiones (Ej: metros de papel higiénico), este es un elemento importante a la hora de determinar que producto es mas barato. Adicionalmente este elemento se combina con las promociones de cada cadena, de cada sucursal y de las tarjetas a las que esta subscrito el usuario (puede que un producto X sea en principio mas barato que el producto Y pero que determinados días haya una promoción en determinada cadena que ponga mas barato el producto Y, o que el usuario tenga tarjeta de determinado banco al que determinada cadena le aplique un descuento si compra los productos de la marcha del producto Y, o que el usuario este subscrito a la tarjeta de descuentos de determinada tarjeta, o alguna de la de los diarios que afectan el valor final del producto de determinada marca, etc.). Adicionalmente puede que el usuario tenga interés en comprar barato pero dentro de determinados limites de calidad.
+
 * **Posibles acciones/soluciones propuestas:** tener en cuenta en el calculo la relación precio/peso(o cantidad o dimensión), permitir al usuario decidir si quiere el producto de cualquier marca o de una marca determinada o de un conjunto determinado de marcas que el seleccione, incluir un perfil de usuario configurable donde este puede colocar si tiene determinada tarjeta, o esta subscrito a determinado club, con el fin de ajustar el calculo a ello, tener en cuenta las promociones de cada cadena con el fin de (de acuerdo a la fecha) ajustar el calculo a las mismas, permitir que el usuario indique cuantas unidades de cada producto quiere (con el fin de tener en cuenta en el calculo las promociones por cantidad) 
 * **Ventajas/Desventajas:** habría que tener en cuenta esto para brindar un resultado mas cercano a la realidad, idealmente habría que tener en cuenta las tazas de interés de las tarjetas de crédito para no reproducir la falsa propaganda de descuento que termina no siendo tal 
 * **Tareas a realizar/información a buscar:**  buscar promociones de cadenas, las puntuales de las sucursales, descuentos de tarjetas, de clubes, etc.
-.
 
-_**+ "Título"**_
+
+##### "Título"
 * **Descripción:**
 * **Posibles acciones/soluciones propuestas:**
 * **Ventajas/Desventajas:**
