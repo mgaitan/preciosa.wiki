@@ -36,6 +36,14 @@ Se supone que el motivo de las ofertas está basada en estudios de marketing que
 
 * **Ventajas/Desventajas:** Le permitirá a los usuarios realizar un ahorro extra detectando la combinación de sucursales más baratas donde realizar sus compras.
 
+ Changuito Virtual
+
+    Descripción: Lo mismo que el changuito virtual con la mas barato pero una "fase inicial" mucho mas rápida de implementar. La idea general seria desde la web implementar un "carrito de compras" que el usuario vaya agregando productos y luego pueda imprimir. Que la lista final solo contenga el producto y el mejor precio. Esto serviría solo de referencia a la hora de comprar, es decir: "El mejor precio es $2 y en el supermercado a donde voy lo encuentro a $4, yo decido si pagar el sobreprecio o no". También como opción de implementacion rápida seria poder guardar la lista para usarla mes a mes.
+
+    Ventajas: Atraer a los usuarios desde otra perspectiva: "Armar mi lista de compras facilmente"
+    Desventajas: Es solo a modo utilidad básica, pero como menciona esta bueno para una primera rapida implementación del "changuito virtual con un super algoritmo de búsqueda de precios y locación"
+
+
 ##### Ampliar la Base Comercios en la Base de Datos más allá de la cadena de Supermercados.
 
 * **Descripción:** La idea consiste en que la aplicación no se limite solo a las cadenas de hiper/supermercados, sino que puedan sumarse en el futuro grandes corralones de materiales para la construcción, distribuidores locales/zonales de mercadería, pequeños almacenes, la despensas de los barrios, etc.
