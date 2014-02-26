@@ -10,7 +10,10 @@ En particular, acotaremos a los dos componentes más importantes: [API](https://
 
 ## Flow de la app mobile
 
-A pedido de un diseñador que ofreció realizar algo de la maquetación web necesaria, [acá](https://github.com/mgaitan/preciosa_mobile/issues/2#issuecomment-35852055) describí un caso de uso típico de la aplicación movil, y las pantallas/funciones necesarias
+A pedido de un diseñador que ofreció realizar algo de la maquetación web necesaria, [acá](https://github.com/mgaitan/preciosa_mobile/issues/2#issuecomment-35852055) describí un caso de uso típico de la aplicación movil, y las pantallas/funciones necesarias. 
+
+Hay una [prueba de concepto](http://mgaitan.github.io/preciosa_mobile/) y algunos diseños estéticos de la app [(1)](http://a.disquscdn.com/uploads/mediaembed/images/844/2727/original.jpg) y [(2)](http://a.disquscdn.com/uploads/mediaembed/images/845/5478/original.jpg) . Sin embargo, a priori, no es objetivo que la primera versión se vea "bonita". 
+
 
 #### 1) Pantalla principal: búsqueda de productos 
 
