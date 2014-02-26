@@ -4,7 +4,9 @@ Este es un articulo que intenta unificar la info sobre
 - dónde vamos y
 - qué tareas hay que realizar para llegar allí. 
 
-En particular, acotaremos a los dos componentes más importantes: API y aplicación mobile básica
+En particular, acotaremos a los dos componentes más importantes: [API](https://github.com/mgaitan/preciosa/wiki/Roadmap-sprint-para-la-version-0.1-%28primer-release%29#wiki-api) y [aplicación mobile básica](https://github.com/mgaitan/preciosa/wiki/Roadmap-sprint-para-la-version-0.1-(primer-release)#wiki-flow-de-la-app-mobile)
+
+
 
 ## Flow de la app mobile
 
@@ -94,5 +96,5 @@ El listado de recursos/vistas básicas provistas por la API está descripto en [
 - [ ] Cadena. List + create
 - [x] Ciudades . List (sólo lectura)
 
-
+Si se desea, podemos desglosar esta lista como tareas independientes con el tag [API](https://github.com/mgaitan/preciosa/issues?direction=desc&labels=API&page=1&sort=updated&state=open)
 
