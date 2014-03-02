@@ -64,6 +64,20 @@ Se supone que el motivo de las ofertas está basada en estudios de marketing que
 ##### "Generación de Estadisticas y Estudios de Aumentos de Precios"
 * **Descripción:** Una vez que Preciosa tenga una base de datos, actualizada diariamente por miles de usuarios distribuidos a lo largo y ancho del país, se podrán ir agregando más funcionalidades a la apliación. Por ejemplo se podrían realizar estudios sobre la variación de los costos de productos particulares en el mercado (por rubro, marca, zona, etc.) o de esos mismos productos en determinada cadena de supermercados, se podría medir el costo de la canasta básica de alimentos, calcular el Indice de Precios al Consumidor (IPC), medir la inflación real del país (al menos en los productos comercializados por supermercados) con una precisión muy fina.
 
+##### "Compras On-Line"
+* **Descripción:**
+Se puede hacer una red de comercios adheridos (aquellos que carguen y mantengan actualizada los precios de sus productos), en la cual los clientes puedan hacer su compra on-line (pagarlas por internet o personalmente en el local) y luego retirarlas directamente por el supermercado (se calcula que los clientes argentinos pierden aproximadamente 15' haciendo colas en los super) o en el caso de comercios que lo implementen recibirlas en su casa mediante delivery. El super se encargará de reunir los productos, embolsarlos, etc. El cliente llega al local, simplemente muestra el código de compra (eventualmente paga) y retira los productos. Ambos servicios de pago virtual y pago en el local ya se encuetran implementados por varias cadenas de supermercados.
+
+Según cifras de la Cámara Argentina de Comercio Electrónico (CACE) publicadas en el portal La Nación, en 2012 el crecimiento de la venta online de los supermercados fue incluso superior al 44% que fue lo que creció la sumatoria de todo el e-commerce en el país. En este sentido, se calcula que entre alimentos, bebidas y productos de limpieza, se vendieron más de 1.200 millones de pesos por vía digital durante ese mismo período.
+
+* **Ventajas/Desventajas:**
+Lo más importante es que, con una aplicación como preciosa, los comercios "chicos": supermercados unilocales, almacenes, despensas, etc pueden ingresar al negocio de la venta on-line de alimentos ayudando al crecimiento y fortalecimiento de este tipo de emprendimientos.
+
+Los usuarios pueden ahorrar -aún más- realizando sus compras vía internet que yendo al supermercado en persona. Esto se debe -según estudios de las grandes cadenas de supermercados- a que las compras online suelen ser más racionales y ajustadas a la lista inicial de compra debido a que el cliente no se ve tentado frente a los productos en góndola e influenciado por las estrategias de marketing de los supermercados.
+
+Por último esta funcionalidad permitiría combatir el "costo agregado" que las cadenas de supermercados aplican al realizar una compra on-line, permitiendo que los usuarios realicen su compra on-line a menor costo en un comercio cercano a su domicilio. (Algunas de las principales cadenas ofrecen el mismo precio en la góndola que en la pantalla, mientras que otras ofertan sus productos en Internet entre un 7% y un 10% más caros que en el supermercado). 
+
+ 
 
 ##### "Título"
 * **Descripción:**
