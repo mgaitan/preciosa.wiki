@@ -1,4 +1,4 @@
-Vagrant es una herramienta pensada para crear y manipular maquinas virtuales de manera sencilla y bastante automatizada, vamos a aprovechar esta posibilidad para armar un entorno de desarrollo simple para preciosa. 
+Vagrant es una herramienta pensada para crear y manipular maquinas virtuales de manera sencilla y bastante automatizada, vamos a aprovechar esta posibilidad para armar un entorno de desarrollo simple para preciosa. Esta solución esta probada para funcionar solo desde la versión 13.04 de Ubuntu.
 
 Primero que nada hace falta instalar Vagrant y VirtualBox.
 
