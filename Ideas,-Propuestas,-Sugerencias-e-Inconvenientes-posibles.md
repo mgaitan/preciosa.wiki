@@ -23,7 +23,6 @@
 ##### Changuito Virtual para detectar los supermercados más baratos donde realizar las compras.
 
 * **Descripción:** 
-
 Sería muy interesante que no solo se pueda chequear donde es más barato comprar tal o cual producto sino también implementar un changuito virtual para que la gente ponga todo lo que quiere comprar. Como el tiempo de la gente es limitado y además movilizarse tiene un costo sería muy anti práctico que alguien tenga que ir a 10 lugares distintos a comprar cada uno de los productos más baratos. 
 
 Como alternativa lo que el sitio podría ofrecer es que según el changuito virtual del usuario, la zona de preferencias de compra, el radio en el que está dispuesto a moverse y la cantidad máxima de supermercados que esta dispuesto a recorrer, calcule dentro de esas opciones en que super/s le conviene comprar los producto. 
@@ -38,7 +37,7 @@ Se supone que el motivo de las ofertas está basada en estudios de marketing que
 
 ##### Changuito Virtual
 
-* **Descripción:** Lo mismo que el changuito virtual con la mas barato pero una "fase inicial y desde web" mucho mas rápida de implementar. La idea general seria desde la web implementar un "carrito de compras" que el usuario vaya agregando productos y luego pueda imprimir. Que la lista final solo contenga el producto y el mejor precio. Esto serviría solo de referencia a la hora de comprar, es decir: "El mejor precio es $2 y en el supermercado a donde voy lo encuentro a $4, yo decido si pagar el sobreprecio o no". También como opción de implementacion rápida seria poder guardar la lista para usarla mes a mes.
+* **Descripción:** Lo mismo que el changuito virtual con lo mas barato pero una "fase inicial y desde web" mucho mas rápida de implementar. La idea general seria desde la web implementar un "carrito de compras" que el usuario vaya agregando productos y luego pueda imprimir. Que la lista final solo contenga el producto y el mejor precio. Esto serviría solo de referencia a la hora de comprar, es decir: "El mejor precio es $2 y en el supermercado a donde voy lo encuentro a $4, yo decido si pagar el sobreprecio o no". También como opción de implementacion rápida seria poder guardar la lista para usarla mes a mes.
 
 * **Ventajas:** **Atraer a los usuarios** desde otra perspectiva: "Armar mi lista de compras fácilmente"
 * **Desventajas:** Es solo a modo utilidad básica, pero como mencione esta bueno para una primera rápida implementación del "changuito virtual con un super algoritmo de búsqueda de precios y locación"
@@ -61,6 +60,9 @@ Se supone que el motivo de las ofertas está basada en estudios de marketing que
 * **Posibles acciones/soluciones propuestas:** tener en cuenta en el calculo la relación precio/peso(o cantidad o dimensión), permitir al usuario decidir si quiere el producto de cualquier marca o de una marca determinada o de un conjunto determinado de marcas que el seleccione, incluir un perfil de usuario configurable donde este puede colocar si tiene determinada tarjeta, o esta subscrito a determinado club, con el fin de ajustar el calculo a ello, tener en cuenta las promociones de cada cadena con el fin de (de acuerdo a la fecha) ajustar el calculo a las mismas, permitir que el usuario indique cuantas unidades de cada producto quiere (con el fin de tener en cuenta en el calculo las promociones por cantidad) 
 * **Ventajas/Desventajas:** habría que tener en cuenta esto para brindar un resultado mas cercano a la realidad, idealmente habría que tener en cuenta las tazas de interés de las tarjetas de crédito para no reproducir la falsa propaganda de descuento que termina no siendo tal 
 * **Tareas a realizar/información a buscar:**  buscar promociones de cadenas, las puntuales de las sucursales, descuentos de tarjetas, de clubes, etc.
+
+##### "Generación de Estadisticas y Estudios de Aumentos de Precios"
+* **Descripción:** Una vez que Preciosa tenga una base de datos, actualizada diariamente por miles de usuarios distribuidos a lo largo y ancho del país, se podrán ir agregando más funcionalidades a la apliación. Por ejemplo se podrían realizar estudios sobre la variación de los costos de productos particulares en el mercado (por rubro, marca, zona, etc.) o de esos mismos productos en determinada cadena de supermercados, se podría medir el costo de la canasta básica de alimentos, calcular el Indice de Precios al Consumidor (IPC), medir la inflación real del país (al menos en los productos comercializados por supermercados) con una precisión muy fina.
 
 
 ##### "Título"
