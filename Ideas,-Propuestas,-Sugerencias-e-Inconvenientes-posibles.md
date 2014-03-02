@@ -66,11 +66,13 @@ Se supone que el motivo de las ofertas está basada en estudios de marketing que
 
 ##### "Compras On-Line"
 * **Descripción:**
+
 Se puede hacer una red de comercios adheridos (aquellos que carguen y mantengan actualizada los precios de sus productos), en la cual los clientes puedan hacer su compra on-line (pagarlas por internet o personalmente en el local) y luego retirarlas directamente por el supermercado (se calcula que los clientes argentinos pierden aproximadamente 15' haciendo colas en los super) o en el caso de comercios que lo implementen recibirlas en su casa mediante delivery. El super se encargará de reunir los productos, embolsarlos, etc. El cliente llega al local, simplemente muestra el código de compra (eventualmente paga) y retira los productos. Ambos servicios de pago virtual y pago en el local ya se encuetran implementados por varias cadenas de supermercados.
 
 Según cifras de la Cámara Argentina de Comercio Electrónico (CACE) publicadas en el portal La Nación, en 2012 el crecimiento de la venta online de los supermercados fue incluso superior al 44% que fue lo que creció la sumatoria de todo el e-commerce en el país. **Se calcula que las ventas on-line representa del 3 a 5% de las ventas totales de las principales cadenas de supermercados**.
 
 * **Ventajas/Desventajas:**
+
 Lo más importante es que, con una aplicación como preciosa, los comercios "chicos": supermercados unilocales, almacenes, despensas, etc pueden ingresar al negocio de la venta on-line de alimentos ayudando al crecimiento y fortalecimiento de este tipo de emprendimientos.
 
 Los usuarios pueden ahorrar -aún más- realizando sus compras vía internet que yendo al supermercado en persona. Esto se debe -según estudios de las grandes cadenas de supermercados- a que las compras online suelen ser más racionales y ajustadas a la lista inicial de compra debido a que el cliente no se ve tentado frente a los productos en góndola e influenciado por las estrategias de marketing de los supermercados.
@@ -81,6 +83,7 @@ Por último esta funcionalidad permitiría combatir el "costo agregado" que las 
 * **Descripción:** Un revista virtual que se confeccione por zona, resumiendo todos los mejores precios de la zona (¿y porque no? hasta personalizadas basandose en el historial de  compra de cada usuario). Al estilo de las que tiran los super grandes puerta a puerta.
 
 * **Ventajas/Desventajas:**  
+
 Los usuarios podrán informarse periódicamente sobre los costos de determinados productos que estén en su lista de compras frecuentes permitiendo aprovechar "ofertas" de supermercados y comercios de la zona.
  
 Por otro lado esta funcionalidad le permitiría a los mercados "chicos" llegar a cientos o miles de potenciales clientes de su barrio o zonas aledañas que de otra manera les sería imposible alcanzar, permitiendoles a la vez competir con las tiradas publicitarias de las cadenas de supermercados.
