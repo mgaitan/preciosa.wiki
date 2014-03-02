@@ -1,0 +1,39 @@
+Primero que nada hace falta instalar vagrant
+
+    sudo apt-get install vagrant virtualbox
+
+Luego hacer una carpeta para la maquina de vagrant
+
+    mkdir preciosavag
+    cd preciosavag
+
+adentro de esa carpeta iniciamos una maquina virtual de Vagrant, esto implica bajar una imagen de aproximadamente 300MB, lo que va a tomar un poco de tiempo pero por suerte es posible realizar con un solo comando
+
+    vagrant init saucy32 http://cloud-images.ubuntu.com/vagrant/saucy/current/saucy-server-cloudimg-i386-vagrant-disk1.box
+
+Se va a crear un archivo Vagrantfile, lo abrimos, borramos todo lo que tiene adentro y ponemos estas lineas:
+
+    # -*- mode: ruby -*-
+    # vi: set ft=ruby :
+
+    Vagrant.configure("2") do |config|
+      config.vm.box = "saucy32"
+      config.vm.network :forwarded_port, guest: 8000, host: 8000
+      config.vm.provision "shell", inline: "curl -o preciosasetup.sh https://gist.githubusercontent.com/jairot/9299910/raw/a29baba5e383a037b2d773a1a59778c7f4c87deb/preciosasetup.sh; sh preciosasetup.sh #{ENV['REPO']}"
+    end
+
+En la consola exportar el link a tu fork del repositorio de preciosa, es importante que el link sea https, y no ssh para no tener problemas con las keys
+
+    export REPO="<Link al repo en HTTPS>"
+
+ahora levantamos la maquina virtual creada por vagrant
+
+    vagrant up
+
+El proceso de instalación va a tomar un tiempo, porque implica instalar muchas cosas.
+
+Por ultimo, luego de que termina el proceso de instalación, nos conectamos a la maquina virtual por ssh
+
+    vagrant ssh
+
+en el home, adentro de la carpeta preciosa tenemos la instalación de preciosa lista para usar!
