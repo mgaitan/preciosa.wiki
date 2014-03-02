@@ -55,12 +55,7 @@ _**Implementación de Herramientas para Aprovechar la Ayuda de Colaboradores sin
 
 Para intentar aprovechar la "buena voluntad" de gente que se ha interesado por la idea pero no tiene conocimientos técnicos se necesita implementar un conjunto básico de formularios en la web (o sea, django simple y puro). Es decir, infraestructura básica para que *humanos* aumenten o corrijan nuestro datos. 
 
-**En principio lo importante sería:** 
-* signup/login (#58)
-* Formulario para cargar cadenas/sucursales de supermercados que convenga directamente cargar a mano y no hacer un scrapper. (tickect #59)
-* Formulario para cargar fabricante/marcas   (tickect #36)
-* Formulario para "mapear" descripciones genéricas de los productos a una marca (ejemplo para un humano argentino es fácil decodificar que por la descripcion de [2] es un producto marca Natura, pero para un algoritmo no es tan trivial (mucho más facil hacer un form). 
-* Geoposicionar las sucursales: la mayoria de los datos que tenemos tiene la direccion (como texto) y la ciudad (como ID, texto, coordenadas, etc), pero realmente desconocemos el "lugar exácto donde está el super" y si google maps no sabe decodificar la direccion, se va a complicar la implementación de ideas futuras. 
+¡Esto ya se encuentra implementado!. Ahora cualquiera persona sin conocimientos técnicos puede colaborar en el proyecto simplemente ingresando a: [http://preciosdeargentina.com.ar/voluntarios/](http://preciosdeargentina.com.ar/voluntarios/)
 
 ***
 
@@ -149,9 +144,9 @@ Otra forma de incentivar a participar es la típica gilada de las medallitas y l
 ### Ubicación del Cliente.
 La idea de base es que cuando un usuario ingresa al sitio web debería consultarsele sobre su ubicación actual. 
 
-Hasta ahora parte importante del trabajo es conseguir data de las direcciones de sucursales de supermercados en las distintas ciudades. Esa info se ha completado cruzandola con una BBDD de ciudades (dump de geonames.org) que tienen coordenadas lat/long, pero las sucursales en sí aun no están "geolocalizadas".
+Una parte importante del trabajo es conseguir data de las direcciones de sucursales de supermercados en las distintas ciudades. Esa info se ha completado cruzandola con una BBDD de ciudades (dump de geonames.org) que tienen coordenadas lat/long. Por otro lado se ha logrado implementar un sistema para "geolocalizar" las sucursales que ya se encuentran cargadas en la base de datos y las que sean cargadas en el futuro mediante la API Pública de Google Maps.
 
-A futuro la idea es que a traves de geolocalización automáticamente se pueda detectar desde el móvil en qué sucursal se encuentra el usaurio, pero por ahora bastará con la ciudad y un buscador de supermercados de esa ciudad.
+La idea es que a traves de geolocalización automáticamente se pueda detectar desde el móvil en qué sucursal se encuentra el usaurio. De ser necesario, por razones temporales, en un principio bastará con la ciudad y un buscador de supermercados de esa ciudad.
 
 En la web será analogo a esto último. Se podría detectar, con geoip por ejemplo, desde donde está el usuario consultando y de esta forma se podrían filtrar los resultados para esa ciudad.
 
