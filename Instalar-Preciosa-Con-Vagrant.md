@@ -1,17 +1,19 @@
-Primero que nada hace falta instalar vagrant
+Vagrant es una herramienta pensada para crear y manipular maquinas virtuales de manera sencilla y bastante automatizada, vamos a aprovechar esta posibilidad para armar un entorno de desarrollo simple para preciosa. 
+
+Primero que nada hace falta instalar Vagrant y VirtualBox.
 
     sudo apt-get install vagrant virtualbox
 
-Luego hacer una carpeta para la maquina de vagrant
+Luego hacer una carpeta para la maquina de Vagrant:
 
     mkdir preciosavag
     cd preciosavag
 
-adentro de esa carpeta iniciamos una maquina virtual de Vagrant, esto implica bajar una imagen de aproximadamente 300MB, lo que va a tomar un poco de tiempo pero por suerte es posible realizar con un solo comando
+adentro de esa carpeta iniciamos una maquina virtual de Vagrant, esto implica bajar una imagen de aproximadamente 300MB, lo que va a tomar un poco de tiempo, pero con un solo comando:
 
     vagrant init saucy32 http://cloud-images.ubuntu.com/vagrant/saucy/current/saucy-server-cloudimg-i386-vagrant-disk1.box
 
-Se va a crear un archivo Vagrantfile, lo abrimos, borramos todo lo que tiene adentro y ponemos estas lineas:
+Esto crea automáticamente un archivo de configuración Vagrantfile, lo abrimos, borramos todo lo que tiene adentro y ponemos estas lineas:
 
     # -*- mode: ruby -*-
     # vi: set ft=ruby :
@@ -26,7 +28,7 @@ En la consola exportar el link a tu fork del repositorio de preciosa, es importa
 
     export REPO="<Link al repo en HTTPS>"
 
-ahora levantamos la maquina virtual creada por vagrant
+ahora levantamos la maquina virtual creada por Vagrant
 
     vagrant up
 
@@ -36,4 +38,4 @@ Por ultimo, luego de que termina el proceso de instalación, nos conectamos a la
 
     vagrant ssh
 
-en el home, adentro de la carpeta preciosa tenemos la instalación de preciosa lista para usar!
+en el home, adentro de la carpeta preciosa tenemos la instalación de preciosa lista para usar!(Aun hace falta hacer syncdb)
