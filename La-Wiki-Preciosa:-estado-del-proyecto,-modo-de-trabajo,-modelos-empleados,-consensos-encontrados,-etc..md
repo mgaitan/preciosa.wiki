@@ -53,9 +53,9 @@ La segunda vez que consulten desde Córdoba, ya podremos dar dos referencias y a
 
 _**Implementación de Herramientas para Aprovechar la Ayuda de Colaboradores sin Conocimientos Técnicos**_
 
-Para intentar aprovechar la "buena voluntad" de gente que se ha interesado por la idea pero no tiene conocimientos técnicos se necesita implementar un conjunto básico de formularios en la web (o sea, django simple y puro). Es decir, infraestructura básica para que *humanos* aumenten o corrijan nuestro datos. 
+Para intentar aprovechar la "buena voluntad" de gente que se ha interesado por la idea pero no tiene conocimientos técnicos se ha implementado un conjunto básico de formularios en la web. Es decir, infraestructura básica para que *humanos* aumenten o corrijan nuestro datos. 
 
-¡Esto ya se encuentra implementado!. Ahora cualquiera persona sin conocimientos técnicos puede colaborar en el proyecto simplemente ingresando a: [http://preciosdeargentina.com.ar/voluntarios/](http://preciosdeargentina.com.ar/voluntarios/)
+Cualquiera persona puede colaborar en el proyecto simplemente ingresando a: [http://preciosdeargentina.com.ar/voluntarios/](http://preciosdeargentina.com.ar/voluntarios/)
 
 ***
 
