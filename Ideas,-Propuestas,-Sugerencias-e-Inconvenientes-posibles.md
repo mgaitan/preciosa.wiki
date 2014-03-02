@@ -77,7 +77,13 @@ Los usuarios pueden ahorrar -aún más- realizando sus compras vía internet que
 
 Por último esta funcionalidad permitiría combatir el "costo agregado" que las cadenas de supermercados aplican al realizar una compra on-line, permitiendo que los usuarios realicen su compra on-line a menor costo en un comercio cercano a su domicilio. (Algunas de las principales cadenas ofrecen el mismo precio en la góndola que en la pantalla, mientras que otras ofertan sus productos en Internet entre un 7% y un 10% más caros que en el supermercado). 
 
+##### Revista Digital de Mejores Precios ("Ofertas")
+* **Descripción:** Un revista virtual que se confeccione por zona, resumiendo todos los mejores precios de la zona (¿y porque no? hasta personalizadas basandose en el historial de  compra de cada usuario). Al estilo de las que tiran los super grandes puerta a puerta.
+
+* **Ventajas/Desventajas:**  
+Los usuarios podrán informarse periódicamente sobre los costos de determinados productos que estén en su lista de compras frecuentes permitiendo aprovechar "ofertas" de supermercados y comercios de la zona.
  
+Por otro lado esta funcionalidad le permitiría a los mercados "chicos" llegar a cientos o miles de potenciales clientes de su barrio o zonas aledañas que de otra manera les sería imposible alcanzar, permitiendoles a la vez competir con las tiradas publicitarias de las cadenas de supermercados.
 
 ##### "Título"
 * **Descripción:**
