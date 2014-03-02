@@ -20,6 +20,7 @@ Esto crea automáticamente un archivo de configuración Vagrantfile, lo abrimos,
 
     Vagrant.configure("2") do |config|
       config.vm.box = "saucy32"
+      config.vm.box_url = "http://cloud-images.ubuntu.com/vagrant/saucy/current/saucy-server-cloudimg-i386-vagrant-disk1.box"
       config.vm.network :forwarded_port, guest: 8000, host: 8000
       config.vm.provision "shell", inline: "curl -o preciosasetup.sh https://gist.githubusercontent.com/jairot/9299910/raw/a29baba5e383a037b2d773a1a59778c7f4c87deb/preciosasetup.sh; sh preciosasetup.sh #{ENV['REPO']}"
     end
