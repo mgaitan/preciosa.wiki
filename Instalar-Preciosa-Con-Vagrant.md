@@ -32,10 +32,8 @@ Adentro de la maquina virtual nos ubicamos en el directorio preciosa del home
 
     sudo python manage.py cities_light
 
-    python manage.py loaddata fixtures/flatpages.json \
-        fixtures/blog.json fixtures/newsletter.json \
-        fixtures/ciudades.json  fixtures/sucursales.json \ fixtures/categorias.json fixtures/marcas.json \
-        fixtures/productos.json fixtures/precios.json
+    python manage.py loaddata fixtures/*.json
+
 
 Los fixtures cargan datos al schema creado en la etapa anterior.
 
