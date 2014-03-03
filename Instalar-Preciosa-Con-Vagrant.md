@@ -28,9 +28,10 @@ Adentro de la maquina virtual nos ubicamos en el directorio preciosa del home
 
         python manage.py migrate
 
-2. Correr las migraciones::
+2. Correr las migraciones
 
     sudo python manage.py cities_light
+
     python manage.py loaddata fixtures/flatpages.json \
         fixtures/blog.json fixtures/newsletter.json \
         fixtures/ciudades.json  fixtures/sucursales.json \ fixtures/categorias.json fixtures/marcas.json \
