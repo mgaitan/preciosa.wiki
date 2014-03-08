@@ -1,4 +1,3 @@
-
 El objetivo de este documento es permitir que desarrolladores puedan
 crear sus entornos de desarrollo en una maquina local
 
@@ -85,6 +84,8 @@ Crear esquemas y cargar datos
     y luego
 
         python manage.py migrate
+        python manage.py migrate radpress
+
 
 2. Correr las migraciones
 
