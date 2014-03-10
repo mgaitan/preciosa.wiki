@@ -3,12 +3,20 @@ Esta página lleva la lista de gente que de alguna u otra manera contribuye o co
 ## Programadores (autores de commits)
 
 - Martín Gaitán
-- cttn
 - Ignacio Benedetti
+- Pablo Ambrosio
+- cttn
+- Jairo Trad
+- Manuel Aristaran
 - Joao Mesquita
 - Gustavo Picon
+- Matías Varela
+- Franco M. Luque
+- Manuel Kaufmann
+- Hernan Lozano
+- ajlopez
+- Pablo Celayes
 - Walter Alini
-- Pablo Ambrosio
 
 Nota: actualizar con 
 
