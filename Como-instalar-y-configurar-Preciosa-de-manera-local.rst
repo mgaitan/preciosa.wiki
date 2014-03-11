@@ -17,14 +17,13 @@ virtualenv_ nos permite aislar la instalación de paquetes de la instalación de
 
     2. No instala paquetes innecesarios en el sistema
 
-Para instalarlo ejecutar en tu shell:
+Para instalarlo ejecutar en tu shell::
 
 
     pip install virtualenv
     virtualenv --no-site-packages preciosa_ve
 
-Una vez instalado, es necesario activar el entorno usando:
-
+Una vez instalado, es necesario activar el entorno usando::
 
     source preciosa_ve/bin/activate
 
@@ -45,20 +44,19 @@ proyecto actual.
 2. Instalación de los requerimientos
 
 ``Preciosa`` requiere muchos paquetes para que funcione correctamente.
-Para instalar lo estrictamente necesario en tu entorno basta ejecutar
+Para instalar lo estrictamente necesario en tu entorno basta ejecutar::
 
     pip install -r requirements.txt
 
-Opcionalmente, si querés algunos otros paquetes útiles (como IPython), podés instalar los paquetes opcionales
+Opcionalmente, si querés algunos otros paquetes útiles (como IPython), podés instalar los paquetes opcionales::
 
     pip install -r requirements/optional.txt
 
 
+.. attention::
 
     Para que estos comandos funcionen, tenés que ejecutarlo
     desde ``root`` de ``Preciosa`` (es decir, la carpeta que creaste cuando clonaste el repositorio) con el virtualenv activado.
-
-
 
 
 
@@ -78,21 +76,16 @@ Crear esquemas y cargar datos
 
 1. Crear base de datos
 
-    Para crear el schema de la base de datos basta ejecutar el comando
+   Para crear el schema de la base de datos basta ejecutar el comando::
 
         python manage.py syncdb
 
-    y luego
+   y luego::
 
         python manage.py migrate
-        python manage.py migrate radpress
 
 
-2. Correr las migraciones
-
-    python manage.py cities_light
-
-3. Cargar los fixtures
+2. Cargar los fixtures::
 
     python manage.py loaddata fixtures/flatpages.json fixtures/blog.json fixtures/newsletter.json fixtures/ciudades.json fixtures/sucursales.json fixtures/categorias.json fixtures/marcas.json fixtures/productos.json fixtures/precios.json
 
@@ -101,12 +94,11 @@ Los fixtures cargan datos al schema creado en la etapa anterior.
 Ejecutando ``Preciosa``
 -----------------------
 
-Primero probá si todo salió bien corriendo los tests
+Primero probá si todo salió bien corriendo los tests::
 
     python manage.py test
 
-
-Para correr ``Preciosa`` basta ejecutar
+Para correr ``Preciosa`` basta ejecutar::
 
     python manage.py runserver
 
