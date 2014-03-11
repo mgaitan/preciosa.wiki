@@ -1,5 +1,6 @@
 El objetivo de este documento es permitir que desarrolladores puedan
-crear sus entornos de desarrollo en una maquina local
+crear sus entornos de desarrollo **en una maquina local**. Si pensás usar Vagrant, usá las instrucciones de [INSTALL.rst](https://github.com/mgaitan/preciosa/blob/develop/INSTALL.rst)
+
 
 Esta guía está pensada principalmente para sistemas Linux Ubuntu/Debian, aunque hay comentarios para otros entornos.
 
