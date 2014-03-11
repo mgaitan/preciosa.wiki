@@ -1,4 +1,5 @@
-El objetivo de este documento es permitir que desarrolladores puedan
+
+El objetivo de este documento es permitir que los desarrolladores puedan
 crear sus entornos de desarrollo **en una maquina local**. Si pensás usar Vagrant, usá las instrucciones de `INSTALL.rst <https://github.com/mgaitan/preciosa/blob/develop/INSTALL.rst>`_
 
 
