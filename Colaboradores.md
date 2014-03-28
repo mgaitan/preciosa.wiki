@@ -62,7 +62,7 @@ git log --format='- %aN' | awk '{arr[$0]++} END{for (i in arr){print arr[i], i;}
 
 ## Mascotas
 
-- [Zamba y Minou](https://twitter.com/tin_nqn_/status/400337125247172608)
+- [Zamba y Minou](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-frc1/t1.0-9/1896735_10151915819776372_1420237815_n.jpg), que comparten la silla con el programador
 
 ## Bancaron la olla durante la odisea
 
