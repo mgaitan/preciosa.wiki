@@ -19,6 +19,7 @@ Esta página lleva la lista de gente que de alguna u otra manera contribuye o co
 - Ángel J. López
 - Pablo Celayes
 - Julián Waksberg
+- Diego Puente
 
 
 Nota: actualizar con 
