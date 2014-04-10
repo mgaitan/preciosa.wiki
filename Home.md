@@ -6,7 +6,7 @@ Esta es la wiki de preciosa, un espacio colaborativo y en construcción permanen
 
 ### Colaboradores
 
-Llevamos un listado de [los colabores y colaboradoras en el proyecto Preciosa](Colaboradores)    
+Llevamos un listado de [los colaboradores y colaboradoras en el proyecto Preciosa](Colaboradores)    
 
 ### Documentación
 
