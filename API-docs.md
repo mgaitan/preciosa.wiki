@@ -9,7 +9,7 @@ In [1]: requests.post('http://localhost:8000/api/v1/sucursales/',
 Out[2]: <Response [201]>
 ```
 
-si se tiene el dato de ubicacion, basta enviarlo como un string con cualquier estructura con dos numeros reales que son lon y lat (en ese orden)
+si se tiene el dato de ubicación, basta enviarlo como un string con cualquier estructura con dos números reales que son lon y lat (en ese orden)
 
 ```python
 In [2]: requests.post('http://localhost:8000/api/v1/sucursales/', 
