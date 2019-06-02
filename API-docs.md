@@ -21,5 +21,5 @@ In [2]: requests.post('http://localhost:8000/api/v1/sucursales/',
 Out[2]: <Response [201]>
 ```
 
-tambien es válido ` 'ubicacion' : '-54.3454545  -45.23', `   o cualquiera que respete el orden de los numeros 
+también es válido ` 'ubicacion' : '-54.3454545  -45.23', `  o cualquiera que respete el orden de los numeros 
 
