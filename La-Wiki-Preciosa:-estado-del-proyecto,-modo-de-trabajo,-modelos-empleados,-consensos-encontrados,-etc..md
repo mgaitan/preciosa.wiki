@@ -1,4 +1,4 @@
-**En este espacio apunteremos ideas y recursos útiles para el desarrollo de Preciosa.**
+**En este espacio apuntaremos ideas y recursos útiles para el desarrollo de Preciosa.**
 
 ***
 
@@ -10,44 +10,44 @@ _Las preguntas a realizarse para fijar estos objetivos pasan por:_
 - CUANDO
 - y COMO (que tareas concretas hay que hacer)
 
-Teniendo en cuenta las limitaciones temporales y la disponibilidad de colaboradores se propone tratar de alcanzar un ["MVP"](http://es.wikipedia.org/wiki/Producto_viable_m%C3%ADnimo) de Preciosa: las funciones minimas que prueben que "la idea funciona/puede funcionar". 
+Teniendo en cuenta las limitaciones temporales y la disponibilidad de colaboradores se propone tratar de alcanzar un ["MVP"](http://es.wikipedia.org/wiki/Producto_viable_m%C3%ADnimo) de Preciosa: las funciones mínimas que prueben que "la idea funciona/puede funcionar". 
 Esto está bosquejado en la maqueta de la app mobile, que podés ver en el siguiente [link.](http://mgaitan.github.io/preciosa_mobile/)
 
-**Resumiendo la idea:** "El usuario indica en qué super está,  busca productos por codigo, categorias o palabras y recibe como información el último (o más confiable) precio en esa sucursal (si existe) y el mejor de la ciudad.
+**Resumiendo la idea:** "El usuario indica en qué supermercado está,  busca productos por código, categorías o palabras y recibe como información el último (o más confiable) precio en esa sucursal (si existe) y el mejor de la ciudad.
 A su vez se le pide al usuario que confirme o corrija con el precio que está viendo en la góndola" 
 
-A ese flow básico de uso se le pueden sumar muchisimas cosas: 
+A ese flow básico de uso se le pueden sumar muchísimas cosas: 
 a) que "autodetecte" la sucursal donde está el usuario.
-b) que te de más info sobre el producto.
+b) que te ofrezca más información sobre el producto.
 c) que te deje dar de alta desde el propio teléfono una sucursal/producto, incluso ciudad, que no está en nuestra base de datos.
-y muchisimas otras cosas que se nos ocurrieron y se nos van a ir ocurriendo. 
+y muchísimas otras cosas que se nos ocurrieron y se nos van a ir ocurriendo. 
 
 _**Para poder alcanzar el objetivo básico planteado hay muchos inconvenientes a solucionar y tareas a realizar:**_
 
 **+ API REST:**
 - Toda la API rest (el ticket #2, pilar de todo el sistema), el cual deberá poder:
-   - dar listas de ciudades / categorias / cadenas de super / sucursales de super que sean filtrables por nombre.  
-   - dar listas de productos filtrables por ID de categoria, descripcion y codigo barra. 
+   - dar listas de ciudades / categorías / cadenas de supermercados / sucursales de supermercados que sean filtrables por nombre.  
+   - dar listas de productos filtrables por ID de categoría, descripción y código de barras. 
    - dar toda la data de detalle de un producto para una determinada sucursal. 
    - recibir (POST) de un usuario autenticado la data de un precio nuevo (será el mismo, en el caso de una confirmación) para un producto-sucursal. 
 
 **+ APP MOBILE:**
-- El cliente web HTML5/js debe saber como usar esa API rest.  
-- El Interface de Usuario debe verse minimamente bonito y sobre todo debe ser simple de usar.
+- El cliente web HTML5/js debe saber como usar esa API Rest.  
+- El Interface de Usuario debe verse mínimamente bonito y sobre todo debe ser simple de usar.
 - La App debería funcionar "lo mejor posible" en android, Iphone y blackberry. 
-- Para filtrar por "codigo de barra" se debería poder tanto ingresar los 13 numeros por teclado como usar el "scanner" de codigo de barra.
+- Para filtrar por "código de barra" se debería poder tanto ingresar los 13 números por teclado como usar el "scanner" de código de barra.
 
 **+ APLICACIÓN WEB:**
-- En la aplicacion web, la cosa deberia ser minimamente igual, sólo que a priori no pondria form para "enviar precios" desde la web. (aunque quizas haya gente que se toma el trabajo de desgrabar un ticket más comodo en su casa). 
+- En la aplicacion web, la cosa debería ser mínimamente igual, sólo que _a priori_ no pondría un formulario para "enviar precios" desde la web. (aunque quizás haya gente que se toma el trabajo de desgrabar un ticket más cómodo en su casa). 
 
 
 
 _**Datos Iniciales de Preciosa**_
  
-Por el momento lo unico que hay son aproximadamente 9000 productos con código de barra conocidos con los precios de las plataformas e-commerce de Walmart, Coto y Jumbo (no todos los productos tiene los tres precios)  y tambien, claro, los productos dentro del acuerdo de precios del gobierno. 
-Algo importante a resolver es que por el momento no tenemos ningun precio, de ningun producto, de ninguna sucursal.  
+Por el momento lo único que hay son aproximadamente 9000 productos con código de barra conocidos con los precios de las plataformas e-commerce de Walmart, Coto y Jumbo (no todos los productos tiene los tres precios)  y también, claro, los productos dentro del acuerdo de precios del gobierno. 
+Algo importante a resolver es que por el momento no tenemos ningún precio, de ningún producto, de ninguna sucursal.  
 
-Entonces la cuestión a resolver es ¿como mostrar lo que tenemos? Por ejemplo, si desde un super de Córdoba se realiza una consulta sobre cuanto sale la Yerba Taragûí de 1Kg, ¿que debería responder el sistema? "no hay datos para Córdoba pero el precio que conocemos online es $XX. ¿qué precio estas viendo en góndola?. 
+Entonces la cuestión a resolver es ¿como mostrar lo que tenemos? Por ejemplo, si desde un super de Córdoba se realiza una consulta sobre cuanto sale la Yerba Taragûí de 1Kg, ¿que debería responder el sistema? "no hay datos para Córdoba pero el precio que conocemos online es $XX. ¿qué precio estás viendo en góndola?. 
 La segunda vez que consulten desde Córdoba, ya podremos dar dos referencias y así, vamos mejorando la precisión de la aplicación.< 
 
 
